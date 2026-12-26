@@ -1,8 +1,6 @@
-# openSUSE Kernel Compiled with Apple T2 Support
-[![build result](https://build.opensuse.org/projects/home:zruoyou/packages/kernel-source-t2/badge.svg?type=default)](https://build.opensuse.org/package/show/home:zruoyou/kernel-source-t2)
-[![Build T2 openSUSE Kernel](https://github.com/ruoyouz/opensuse-kernel-t2/actions/workflows/build-kernel.yml/badge.svg)](https://github.com/ruoyouz/opensuse-kernel-t2/actions/workflows/build-kernel.yml)
+# openSUSE Kernel Compiled with Apple T2 Support (deprecated)
 
-__Working as of 2026-07-12__ (at least in my limited testing)
+[Use this instead](https://github.com/ruoyouz/KaiT2en-openSUSE)
 
 This repo is only used for build triggering and release archiving. The actual building process is hosted on [Open Build Service](https://build.opensuse.org/package/show/home:zruoyou/kernel-source-t2).
 
